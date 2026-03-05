@@ -1,5 +1,3 @@
-# -*- coding: utf-8 -*-
-
 import numpy as np # linear algebra
 import pandas as pd # data processing, CSV file I/O (e.g. pd.read_csv)
 
@@ -50,7 +48,6 @@ train['total']=train['title']+' '+train['author']+' '+train['text']
 # Have a glance at our training set
 train.info()
 train.head()
-
 
 
 
